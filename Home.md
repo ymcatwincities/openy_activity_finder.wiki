@@ -1,6 +1,6 @@
 Welcome to the openy_activity_finder wiki!
 
-Before February 2021 release
+Before [February 2021 Open Y](https://github.com/ymcatwincities/openy/releases) release
 In order to install Open Y and Activity Finder v4 you need to run command
 
 ```bash
