@@ -11,9 +11,9 @@ composer create-project ymcatwincities/openy-project:dev-9.2.x-development-af4 b
 Which will pull Open Y on Drupal 9 development version with Activity Finder v4 development version
 Then you should proceed with a regular installation with Demo content enabled as described in our tutorials. It’s better to setup Extended or Custom( only via drush ) in order to skip a bunch of manual steps
 
-After February Release activity Finder v4 will be included by default
+After the February Release activity Finder v4 will be included by default
 
-When you have Open Y installed, list of command you need to run in order to enable Activity Finder v4
+When you have Open Y installed, list of the command you need to run in order to enable Activity Finder v4
 
 ```bash
 # Solr 4.5-4.9, Activity Finder v4
@@ -21,14 +21,21 @@ drush en -y search_api_solr_legacy openy_prgf_activity_finder_4 || true
 drush en -dvy openy_prgf_af4_demo || true
 ```
 
-After enabling above modules you should visit /admin/config/search/search-api and obtain config.zip from preconfigured by Open Y Solr Server setup
+After enabling the above modules you should visit /admin/config/search/search-api and obtain config.zip from preconfigured by Open Y Solr Server setup
+![image](https://user-images.githubusercontent.com/563412/105169707-90ba2280-5b24-11eb-9c0c-fab09b336723.png)
+
 
 This configuration should be installed on your Solr 4.9.1 server as a independent core. it should be extracted to conf directory of a solr core
+![image](https://user-images.githubusercontent.com/563412/105169758-ad565a80-5b24-11eb-81c3-b29c8b513a7a.png)
 
-Once it is done - ensure name of your core from core.properties file added to Solr Server config in Open Y
+
+Once it is done - ensure the name of your core from core.properties file added to Solr Server config in Open Y
+![image](https://user-images.githubusercontent.com/563412/105169816-c0692a80-5b24-11eb-9254-6abc32a0583d.png)
 
 
 Solr server configuration could be found in Dropdown at /admin/config/search/search-api
+![image](https://user-images.githubusercontent.com/563412/105169887-d4149100-5b24-11eb-8a7c-d5186b8005bb.png)
+![image](https://user-images.githubusercontent.com/563412/105169954-eb537e80-5b24-11eb-8e21-3df8f01a8c14.png)
 
 If you prefer drush configuration you may use commands below, just replace SOLR_CORE_IS_HERE with real core name
 
@@ -45,7 +52,7 @@ drush sapi-i || true
 
 Once you done this you should see Solr Server as Index as Enabled on a /admin/config/search/search-api
 
-If you installed Open Y with Demo content now it is a time to create a Landing Page with Activity Finder v4 component on it.
+If you installed Open Y with Demo content now it is time to create a Landing Page with the Activity Finder v4 component on it.
 In Open Y we have a specially created module which can this for you
 Enable openy_prgf_af4_demo by drush command
 ```bash
@@ -53,15 +60,17 @@ Enable openy_prgf_af4_demo by drush command
 drush en -dvy openy_prgf_af4_demo || true
 ```
 and you’d get /activity-finder-v4 Landing Page created automatically which should look like
+![image](https://user-images.githubusercontent.com/563412/105170014-04f4c600-5b25-11eb-8a4a-b2952d86e7d3.png)
 
 when you visited it.
 By visiting /activity-finder-v4?step=results or clicking on suggested buttons you should see results, activities with filters and all other functionality, shipped with Activity Finder v4
-For the Demo content from OpenY it should look like
+For the Demo content from OpenY, it should look like
+![image](https://user-images.githubusercontent.com/563412/105170087-1dfd7700-5b25-11eb-9e57-5db48e41af5e.png)
 
 
 Activity Finder v3 also installed when you chose Custom Installation with Demo content and is part of demo content. Could be accessed via /activity-finder url and should look like
 
 
-Both v4 and v3 could live together as independent programs on your site, and they will show same data from Program Event Framework of Open Y
+Both v4 and v3 could live together as independent programs on your site, and they will show the same data from the Program Event Framework of Open Y
 
 
