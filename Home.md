@@ -71,6 +71,3 @@ For the Demo content from OpenY, it should look like
 Activity Finder v3 also installed when you chose Custom Installation with Demo content and is part of demo content. Could be accessed via /activity-finder url and should look like
 
 
-Both v4 and v3 could live together as independent programs on your site, and they will show the same data from the Program Event Framework of Open Y
-
-
