@@ -66,8 +66,17 @@ when you visited it.
 By visiting /activity-finder-v4?step=results or clicking on suggested buttons you should see results, activities with filters and all other functionality, shipped with Activity Finder v4
 For the Demo content from OpenY, it should look like
 ![image](https://user-images.githubusercontent.com/563412/105170087-1dfd7700-5b25-11eb-9e57-5db48e41af5e.png)
+See sandboxes
+- Carnation https://sandbox-carnation-cus-d9.openy.org/activity-finder-v4
+- Lily https://sandbox-carnation-cus-d9.openy.org/activity-finder-v4
+- Rose https://sandbox-carnation-cus-d9.openy.org/activity-finder-v4
 
 
-Activity Finder v3 also installed when you chose Custom Installation with Demo content and is part of demo content. Could be accessed via /activity-finder url and should look like
+Activity Finder v3 also installed when you chose Custom Installation with Demo content and is part of demo content. 
+Could be accessed via /activity-finder url 
+See sandboxes
+- Carnation https://sandbox-carnation-cus-d9.openy.org/activity-finder
+- Lily https://sandbox-carnation-cus-d9.openy.org/activity-finder
+- Rose https://sandbox-carnation-cus-d9.openy.org/activity-finder
 
 
