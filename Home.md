@@ -25,7 +25,11 @@ After enabling the above modules you should visit /admin/config/search/search-ap
 ![image](https://user-images.githubusercontent.com/563412/105169707-90ba2280-5b24-11eb-9c0c-fab09b336723.png)
 
 
+> Hint: Open Y module's infrastructure supports SOLR versions 4.5 up to the latest 4.9.x. Activity Finder is tested against Solr 4.9.1. In order to install Solr - [check the documentation on Drupal.org](https://www.drupal.org/node/2502203).
+> Solr versions prior 7.7 are End of Life, Open Y team is working on upgrading support for decent versions of Solr.
+
 This configuration should be installed on your Solr 4.9.1 server as a independent core. it should be extracted to conf directory of a solr core
+
 ![image](https://user-images.githubusercontent.com/563412/105169758-ad565a80-5b24-11eb-81c3-b29c8b513a7a.png)
 
 
