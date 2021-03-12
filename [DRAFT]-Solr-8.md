@@ -1,5 +1,5 @@
 
-
+Solr Docker readme https://github.com/docker-solr/docker-solr/blob/master/README.md
 
 ```sh
 mkdir solr8
